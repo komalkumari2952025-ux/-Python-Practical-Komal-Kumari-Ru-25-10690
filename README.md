@@ -1,1 +1,36 @@
-# -Python-Practical-Komal-Kumari-Ru-25-10690
+# Python-Practical-komal-kumari-RU-25-10690# Python Programming Practical Assignment
+
+Name: Komal Kumari
+
+Erp: RU-25-10690
+
+## Unit-wise Questions Attempted
+
+| Unit | Question Numbers |
+|------|-----------------|
+| Unit 1 | Q1.1, Q1.2 |
+| Unit 2 | Q2.2, Q2.3 |
+| Unit 3 | Q3.1, Q3.2 |
+| Unit 4 | Q4.1, Q4.2 |
+| Unit 5 | Q5.1, Q5.2 |
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- CSV
+- JSON
+- XML
+
+## Total Programs
+
+10 Python Programs
+
+## Description
+
+This repository contains Python practical
+assignments organized into five units.
+Each unit contains two attempted programs
+according to the practical assignment list.
